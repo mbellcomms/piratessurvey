@@ -1,0 +1,12 @@
+# Sensitive data
+*.csv
+Screenshot*
+
+# Staticrypt config
+.staticrypt.json
+
+# Original unprotected file (keep password-protected index.html only)
+Pirates_Tavern_Survey_Results_2026.html
+
+# Claude
+.claude/
